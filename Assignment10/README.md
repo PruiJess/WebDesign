@@ -1,7 +1,7 @@
-## I do think that I will continue to devolope this site for the final, I would like to end up with a website that I can use at the end of the semester. I will also use this as a base to help develope a website for my friend's business.
+## I got to dip into javascript lightly to make interactive links and dynamic pricing inside of forms.
 
-### I want to add more refined styling, especially to the cards, I want to have the images on the homepage cards rotate out every few seconds as a preview feature.
+### Aesthetics and functionality was my main goal and I feel like that has been acomplished. I have gotten feedback a couple of times about the way I have my links with the page the user is on not having a link but I prefer that to having the page highlighted.
 
-### I think it would be nice to implement a storefront for art prints of the astrophotography and photography works, maybe a way to request different sizes and framing options.
+### I got really good at googling solutions to problems with html and css, things can get away pretty fast. I guess maybe use of cards for the other, I like the way they look on websites and they are handy to copy and paste
 
-### I need to optimize the website for mobile use, right now it works but is a bit clunky on my phone and most people will be using their phone when browsing the website.
+### I will be hinest and say that I do not intend to build another website, I find the process tedious and it really isn't something that I like to do. I can fully appreciate the process but I do not want to do this as a business or as part of my services.
